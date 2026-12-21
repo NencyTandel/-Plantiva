@@ -1,0 +1,389 @@
+
+.manage-page {
+    min-height: 100vh;
+    background: #f5f7ef;
+    font-family: Arial, sans-serif;
+    color: #234b35;
+}
+
+.manage-header {
+    background: #234b35;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.manage-header h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.manage-header h1 span {
+    color: #b5d6a0;
+}
+
+.manage-header button {
+    background: white;
+    color: #234b35;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.manage-main {
+    max-width: 1250px;
+    margin: auto;
+    padding: 45px 25px;
+}
+
+.manage-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.manage-heading p {
+    color: #6a9870;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.manage-heading h2 {
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.manage-heading span {
+    color: #788578;
+}
+
+.refresh-btn {
+    background: #2e6844;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.supplier-count {
+    background: #e7f0e1;
+    border: 1px solid #d6e5ce;
+    border-radius: 12px;
+    padding: 20px 25px;
+    width: 230px;
+    margin-bottom: 30px;
+}
+
+.supplier-count h3 {
+    font-size: 30px;
+    margin: 0 0 6px;
+}
+
+.supplier-count p {
+    color: #627a62;
+    margin: 0;
+    font-size: 14px;
+}
+
+.supplier-table-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e7ebdf;
+}
+
+.supplier-table-card > h3 {
+    margin: 0 0 25px;
+    font-size: 21px;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.manage-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.manage-table th {
+    background: #edf4e9;
+    color: #315c3e;
+    text-align: left;
+    padding: 15px;
+    font-size: 14px;
+}
+
+.manage-table td {
+    padding: 15px;
+    border-bottom: 1px solid #edf0e9;
+    color: #626e63;
+    font-size: 14px;
+}
+
+.manage-table tr:hover {
+    background: #fafcf8;
+}
+
+.manage-table .supplier-name {
+    color: #234b35;
+    font-weight: bold;
+}
+
+.pending-label {
+    background: #fff2d9;
+    color: #9b6a13;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.action-buttons {
+    white-space: nowrap;
+}
+
+.approve-btn,
+.reject-btn {
+    padding: 9px 13px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 3px;
+}
+
+.approve-btn {
+    background: #2e7848;
+}
+
+.approve-btn:hover {
+    background: #205b35;
+}
+
+.reject-btn {
+    background: #c34e43;
+}
+
+.reject-btn:hover {
+    background: #a63730;
+}
+
+.table-message {
+    text-align: center;
+    padding: 35px;
+    color: #788578;
+}
+
+.error-text {
+    color: #c0392b;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 45px 15px;
+    color: #788578;
+}
+
+.empty-message div {
+    font-size: 40px;
+}
+
+.empty-message h3 {
+    color: #234b35;
+    margin-bottom: 8px;
+}
+
+.manage-footer {
+    text-align: center;
+    padding: 22px;
+    border-top: 1px solid #e1e8dc;
+    color: #788578;
+}
+
+@media (max-width: 650px) {
+    .manage-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .manage-heading h2 {
+        font-size: 25px;
+    }
+
+    .supplier-count {
+        width: auto;
+    }
+
+    .manage-header {
+        padding: 18px 5%;
+    }
+}
+
+/* ADMIN SIDEBAR IN MANAGE SUPPLIERS */
+
+.manage-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f7ef;
+    font-family: Arial, sans-serif;
+    color: #234b35;
+}
+
+.manage-sidebar {
+    width: 255px;
+    min-width: 255px;
+    min-height: 100vh;
+    background: #1d402d;
+    color: white;
+    padding: 28px 16px 20px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.manage-sidebar-logo {
+    padding: 5px 12px 25px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.manage-sidebar-logo h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.manage-sidebar-logo h2 span {
+    color: #b5d6a0;
+}
+
+.manage-sidebar-logo p,
+.manage-menu-title {
+    color: #a8c4ac;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.manage-menu-title {
+    margin: 28px 12px 14px;
+}
+
+.manage-menu-item {
+    width: 100%;
+    padding: 14px 12px;
+    margin-bottom: 7px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #dce9de;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.manage-menu-item span {
+    width: 22px;
+    font-size: 19px;
+    text-align: center;
+}
+
+.manage-menu-item:hover:not(:disabled) {
+    background: #315b40;
+}
+
+.manage-menu-item.active {
+    background: #dcebd4;
+    color: #20442f;
+    font-weight: bold;
+}
+
+.manage-menu-item:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.manage-menu-item small {
+    margin-left: auto;
+    font-size: 10px;
+}
+
+.manage-sidebar-bottom {
+    margin-top: auto;
+}
+
+.manage-sidebar-message {
+    background: #2b5239;
+    padding: 15px;
+    border-radius: 9px;
+    line-height: 1.7;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.manage-sidebar-logout {
+    width: 100%;
+    background: #294b35;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 13px;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.manage-sidebar-logout:hover {
+    background: #a64138;
+}
+
+.manage-content {
+    flex: 1;
+    min-width: 0;
+    padding: 40px;
+}
+
+.manage-content .manage-heading {
+    margin-top: 0;
+}
+
+.manage-content .manage-footer {
+    margin-top: 35px;
+}
+
+@media (max-width: 750px) {
+    .manage-layout {
+        flex-direction: column;
+    }
+
+    .manage-sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+    }
+
+    .manage-sidebar-bottom {
+        margin-top: 15px;
+    }
+
+    .manage-sidebar-message {
+        display: none;
+    }
+
+    .manage-content {
+        padding: 25px 18px;
+    }
+}
+
